@@ -38,10 +38,10 @@ Soft electronics are well-suited for wearable systems due to their ability to co
 
 | File Name | Description | Corresponding Figure |
 | :--- | :--- | :--- |
-| `Raw Experimental Data 1.csv` | Experimental data for static pressure mapping | Fig. R6a |
-| `Raw Experimental Data 2.csv` | Experimental data for static pressure mapping | Fig. R6b |
-| `Raw Experimental Data 3.csv` | Experimental data for static pressure mapping | Fig. R6d |
-| `Raw Experimental Data 4.csv` | Experimental data for static pressure mapping | Fig. R6c |
+| `Raw Experimental Data 1.csv` | Ultimate Tensile Test Data [1mm/s] | Fig. R6a |
+| `Raw Experimental Data 2.csv` | Ultimate Tensile Test Data [40mm/s] | Fig. R6b |
+| `Raw Experimental Data 3.csv` | Tensile Cyclic Life Test Data [100% stretch rate per cycle] | Fig. R6d |
+| `Raw Experimental Data 4.csv` | Tensile Cyclic Life Test Data [50% stretch rate per cycle] | Fig. R6c |
 | `Sci. China Technol. Sci. 1.mp4` | Supplementary video demonstration | Fig. R6a, Fig. R6b |
 | `Sci. China Technol. Sci. 2.mp4` | Supplementary video demonstration | Fig. R6d |
 | `Sci. China Technol. Sci. 3.mp4` | Supplementary video demonstration | Fig. R7 |
